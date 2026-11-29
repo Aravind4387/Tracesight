@@ -4,8 +4,6 @@
 
 > Evidence-driven observability and root-cause investigation across logs, traces, and metrics.
 
-[![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](LICENSE)
-
 TraceSight is a portfolio adaptation of the open-source LOG-A-TRON observability platform that centralizes telemetry and reconstructs deterministic, evidence-backed investigations across distributed systems. The v0.7.0 foundation combines durable log ingestion, authorization-scoped search, distributed tracing, metrics correlation, and a bounded root-cause analysis workflow in one local Docker Compose stack.
 
 ## Overview
