@@ -2,7 +2,7 @@
 
 ## 1. Delivery objective
 
-Deliver LOG-A-TRON incrementally, proving the complete path from a host log to an authorized cross-service search before adding investigation automation. Each milestone must be runnable, observable, documented, and testable. A milestone is complete only when its acceptance criteria pass; future-phase scaffolding does not count as delivered capability.
+Deliver TraceSight incrementally, proving the complete path from a host log to an authorized cross-service search before adding investigation automation. Each milestone must be runnable, observable, documented, and testable. A milestone is complete only when its acceptance criteria pass; future-phase scaffolding does not count as delivered capability.
 
 The V1 product increment is complete when a developer can:
 
