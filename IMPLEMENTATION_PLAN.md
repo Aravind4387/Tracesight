@@ -1,4 +1,4 @@
-# LOG-A-TRON Implementation Plan
+# TraceSight Implementation Plan
 
 ## 1. Delivery objective
 
