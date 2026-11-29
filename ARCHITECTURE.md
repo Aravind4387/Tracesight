@@ -4,7 +4,7 @@
 
 Implementation status: Phases 1–7 are complete through deterministic investigation, Prometheus correlation, and bounded structured AI RCA. RAG, alerts, incidents, and archival remain deferred.
 
-LOG-A-TRON is an internal, multi-project observability platform for centrally searching logs from many hosts and services, correlating activity by trace and business identifiers, and reconstructing incident evidence. The first release established the trustworthy data and authorization foundation. The current milestone adds deterministic investigation and metrics as the source of truth, with AI limited to explaining a bounded evidence package and never placed on the critical path.
+TraceSight is an internal, multi-project observability platform for centrally searching logs from many hosts and services, correlating activity by trace and business identifiers, and reconstructing incident evidence. The first release established the trustworthy data and authorization foundation. The current milestone adds deterministic investigation and metrics as the source of truth, with AI limited to explaining a bounded evidence package and never placed on the critical path.
 
 The V1 success criterion is:
 
@@ -56,7 +56,7 @@ flowchart LR
     Apps[Company Applications]
     Hosts[Application Hosts]
     IdP[Enterprise OIDC Provider]
-    Platform[LOG-A-TRON]
+    Platform[TraceSight]
     Knowledge[Runbooks and Incident Knowledge]
     LLM[Replaceable LLM Provider - later]
 
