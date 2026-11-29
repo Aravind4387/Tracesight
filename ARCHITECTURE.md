@@ -1,4 +1,4 @@
-# LOG-A-TRON Architecture
+# TraceSight Architecture
 
 ## 1. Purpose and architectural stance
 
