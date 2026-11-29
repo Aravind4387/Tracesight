@@ -1,25 +1,27 @@
-# LOG-A-TRON
+# TraceSight
+
+**Distributed Systems Observability & Root Cause Analysis**
 
 > Evidence-driven observability and root-cause investigation across logs, traces, and metrics.
 
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](LICENSE)
 
-LOG-A-TRON is an open-source observability platform that centralizes telemetry and reconstructs deterministic, evidence-backed investigations across distributed systems. The v0.7.0 foundation combines durable log ingestion, authorization-scoped search, distributed tracing, metrics correlation, and a bounded root-cause analysis workflow in one local Docker Compose stack.
+TraceSight is a portfolio adaptation of the open-source LOG-A-TRON observability platform that centralizes telemetry and reconstructs deterministic, evidence-backed investigations across distributed systems. The v0.7.0 foundation combines durable log ingestion, authorization-scoped search, distributed tracing, metrics correlation, and a bounded root-cause analysis workflow in one local Docker Compose stack.
 
 ## Overview
 
-LOG-A-TRON ingests application logs through OpenTelemetry, moves them durably through Kafka, canonicalizes and masks them, and stores structured events in ClickHouse. A Spring Boot control plane applies server-derived authorization before querying logs, Grafana Tempo traces, or Prometheus metrics. The investigation engine then orders evidence, identifies the earliest supported failure, and separates initiating failures from downstream symptoms.
+TraceSight ingests application logs through OpenTelemetry, moves them durably through Kafka, canonicalizes and masks them, and stores structured events in ClickHouse. A Spring Boot control plane applies server-derived authorization before querying logs, Grafana Tempo traces, or Prometheus metrics. The investigation engine then orders evidence, identifies the earliest supported failure, and separates initiating failures from downstream symptoms.
 
 The repository is a development and evaluation foundation for Phases 1–7. It does not claim production readiness, hosted service availability, or external AI integration.
 
-## Why LOG-A-TRON
+## Problem Statement
 
 - Logs, traces, and metrics are often fragmented across different tools and retention boundaries.
 - The first visible error is frequently a retry, duplicate, lag spike, or other downstream symptom rather than the initiating failure.
 - Engineers lose time manually aligning identifiers, timestamps, dependencies, and metric windows.
 - Investigation must preserve project and environment authorization at every query boundary—not merely hide unauthorized results in the UI.
 
-LOG-A-TRON brings those signals into a bounded investigation model with explicit provenance, confidence, and security controls.
+TraceSight brings those signals into a bounded investigation model with explicit provenance, confidence, and security controls.
 
 ## Key Features
 
@@ -64,7 +66,7 @@ Duplicate delivery rejected
 Kafka lag increases
 ```
 
-LOG-A-TRON identifies database-pool saturation as the initiating failure. The later settlement timeout, retry, duplicate rejection, and Kafka lag are retained as evidence but classified as downstream symptoms rather than competing root causes.
+TraceSight identifies database-pool saturation as the initiating failure. The later settlement timeout, retry, duplicate rejection, and Kafka lag are retained as evidence but classified as downstream symptoms rather than competing root causes.
 
 ## Architecture
 
@@ -182,7 +184,7 @@ The one-shot generator writes deterministic, synthetic scenarios after the stack
 
 ## Testing
 
-The v0.7.0 release checkpoint was verified with:
+The upstream LOG-A-TRON v0.7.0 release documentation reports:
 
 - 61 backend tests passing;
 - frontend unit tests passing;
@@ -201,7 +203,7 @@ corepack pnpm test --watch=false
 corepack pnpm build
 ```
 
-These are local verification results, not production performance benchmarks.
+These are upstream-reported local verification results, not independent verification of this fork or production performance benchmarks. Run the tests after making changes to confirm the current behavior.
 
 ## Repository Structure
 
@@ -244,6 +246,10 @@ Contributions are welcome. For substantial changes, open an issue first so scope
 - Never commit secrets, local environment files, generated logs, dependency trees, or runtime data.
 - Keep implemented functionality distinct from roadmap proposals.
 
-## License
+## Acknowledgments & License
+
+TraceSight is based on LOG-A-TRON, originally released under the Apache License 2.0. Credit for the original implementation belongs to its upstream contributors. Add the original repository URL here before publishing.
+
+This README has been rebranded for the TraceSight portfolio adaptation. Preserve the original copyright notices, [LICENSE](LICENSE), and any applicable NOTICE file, and mark modified files as required by the license.
 
 Licensed under the [Apache License 2.0](LICENSE).
